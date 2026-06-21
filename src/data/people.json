@@ -1,0 +1,227 @@
+[
+  {
+    "id": "brad-pitt-young",
+    "name": "Brad Pitt",
+    "sex": "male",
+    "gender": "man",
+    "age": 30,
+    "imageUrl": "/images/brad-pitt-young.jpg",
+    "description": "Actor, 1990s"
+  },
+  {
+    "id": "brad-pitt-older",
+    "name": "Brad Pitt",
+    "sex": "male",
+    "gender": "man",
+    "age": 55,
+    "imageUrl": "/images/brad-pitt-older.jpg",
+    "description": "Actor, 2010s"
+  },
+  {
+    "id": "beyonce",
+    "name": "Beyoncé",
+    "sex": "female",
+    "gender": "woman",
+    "age": 35,
+    "imageUrl": "/images/beyonce.jpg",
+    "description": "Singer & performer, 2010s"
+  },
+  {
+    "id": "scarlett-johansson",
+    "name": "Scarlett Johansson",
+    "sex": "female",
+    "gender": "woman",
+    "age": 35,
+    "imageUrl": "/images/scarlett-johansson.jpg",
+    "description": "Actress, 2020s"
+  },
+  {
+    "id": "chris-hemsworth",
+    "name": "Chris Hemsworth",
+    "sex": "male",
+    "gender": "man",
+    "age": 37,
+    "imageUrl": "/images/chris-hemsworth.jpg",
+    "description": "Actor, 2020s"
+  },
+  {
+    "id": "zendaya",
+    "name": "Zendaya",
+    "sex": "female",
+    "gender": "woman",
+    "age": 27,
+    "imageUrl": "/images/zendaya.jpg",
+    "description": "Actress & model, 2020s"
+  },
+  {
+    "id": "timothee-chalamet",
+    "name": "Timothée Chalamet",
+    "sex": "male",
+    "gender": "man",
+    "age": 28,
+    "imageUrl": "/images/timothee-chalamet.jpg",
+    "description": "Actor, 2020s"
+  },
+  {
+    "id": "rihanna",
+    "name": "Rihanna",
+    "sex": "female",
+    "gender": "woman",
+    "age": 33,
+    "imageUrl": "/images/rihanna.jpg",
+    "description": "Singer & entrepreneur, 2020s"
+  },
+  {
+    "id": "idris-elba",
+    "name": "Idris Elba",
+    "sex": "male",
+    "gender": "man",
+    "age": 48,
+    "imageUrl": "/images/idris-elba.jpg",
+    "description": "Actor, 2020s"
+  },
+  {
+    "id": "ana-de-armas",
+    "name": "Ana de Armas",
+    "sex": "female",
+    "gender": "woman",
+    "age": 35,
+    "imageUrl": "/images/ana-de-armas.jpg",
+    "description": "Actress, 2020s"
+  },
+  {
+    "id": "dev-patel",
+    "name": "Dev Patel",
+    "sex": "male",
+    "gender": "man",
+    "age": 33,
+    "imageUrl": "/images/dev-patel.jpg",
+    "description": "Actor & director, 2020s"
+  },
+  {
+    "id": "lupita-nyongo",
+    "name": "Lupita Nyong'o",
+    "sex": "female",
+    "gender": "woman",
+    "age": 40,
+    "imageUrl": "/images/lupita-nyongo.jpg",
+    "description": "Actress, 2020s"
+  },
+  {
+    "id": "harry-styles",
+    "name": "Harry Styles",
+    "sex": "male",
+    "gender": "man",
+    "age": 29,
+    "imageUrl": "/images/harry-styles.jpg",
+    "description": "Singer & actor, 2020s"
+  },
+  {
+    "id": "margot-robbie",
+    "name": "Margot Robbie",
+    "sex": "female",
+    "gender": "woman",
+    "age": 33,
+    "imageUrl": "/images/margot-robbie.jpg",
+    "description": "Actress & producer, 2020s"
+  },
+  {
+    "id": "oscar-isaac",
+    "name": "Oscar Isaac",
+    "sex": "male",
+    "gender": "man",
+    "age": 44,
+    "imageUrl": "/images/oscar-isaac.jpg",
+    "description": "Actor, 2020s"
+  },
+  {
+    "id": "florence-pugh",
+    "name": "Florence Pugh",
+    "sex": "female",
+    "gender": "woman",
+    "age": 28,
+    "imageUrl": "/images/florence-pugh.jpg",
+    "description": "Actress, 2020s"
+  },
+  {
+    "id": "michael-b-jordan",
+    "name": "Michael B. Jordan",
+    "sex": "male",
+    "gender": "man",
+    "age": 36,
+    "imageUrl": "/images/michael-b-jordan.jpg",
+    "description": "Actor & director, 2020s"
+  },
+  {
+    "id": "hunter-schafer",
+    "name": "Hunter Schafer",
+    "sex": "male",
+    "gender": "trans woman",
+    "age": 24,
+    "imageUrl": "/images/hunter-schafer.jpg",
+    "description": "Model & actress, 2020s"
+  },
+  {
+    "id": "keanu-reeves-young",
+    "name": "Keanu Reeves",
+    "sex": "male",
+    "gender": "man",
+    "age": 30,
+    "imageUrl": "/images/keanu-reeves-young.jpg",
+    "description": "Actor, 1990s"
+  },
+  {
+    "id": "keanu-reeves-older",
+    "name": "Keanu Reeves",
+    "sex": "male",
+    "gender": "man",
+    "age": 58,
+    "imageUrl": "/images/keanu-reeves-older.jpg",
+    "description": "Actor, 2020s"
+  },
+  {
+    "id": "monica-bellucci",
+    "name": "Monica Bellucci",
+    "sex": "female",
+    "gender": "woman",
+    "age": 40,
+    "imageUrl": "/images/monica-bellucci.jpg",
+    "description": "Actress & model, 2000s"
+  },
+  {
+    "id": "bad-bunny",
+    "name": "Bad Bunny",
+    "sex": "male",
+    "gender": "man",
+    "age": 29,
+    "imageUrl": "/images/bad-bunny.jpg",
+    "description": "Singer & performer, 2020s"
+  },
+  {
+    "id": "elliot-page",
+    "name": "Elliot Page",
+    "sex": "female",
+    "gender": "trans man",
+    "age": 36,
+    "imageUrl": "/images/elliot-page.jpg",
+    "description": "Actor, 2020s"
+  },
+  {
+    "id": "priyanka-chopra",
+    "name": "Priyanka Chopra",
+    "sex": "female",
+    "gender": "woman",
+    "age": 40,
+    "imageUrl": "/images/priyanka-chopra.jpg",
+    "description": "Actress & producer, 2020s"
+  },
+  {
+    "id": "tom-holland",
+    "name": "Tom Holland",
+    "sex": "male",
+    "gender": "man",
+    "age": 27,
+    "imageUrl": "/images/tom-holland.jpg",
+    "description": "Actor, 2020s"
+  }
+]
